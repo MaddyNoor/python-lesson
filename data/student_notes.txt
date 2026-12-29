@@ -1,0 +1,3 @@
+Python file handling seekh raha hoon.
+with block file ko automatically close karta hai.
+Yeh line baad mein add hui.
