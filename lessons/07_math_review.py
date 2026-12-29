@@ -61,6 +61,11 @@ def statistics():
     print("Median (beech ki value):", np.median(scores))
     print("Standard deviation (spread):", round(float(np.std(scores)), 2))
     print("Minimum:", np.min(scores), "Maximum:", np.max(scores))
+    sco=np.array([2,4,6])
+    print("MY (average):", np.mean(sco))
+    print("Median (beech ki value):", np.median(sco))
+
+
 
 
 def review_questions():
