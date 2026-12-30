@@ -18,7 +18,8 @@ Start/
 │   ├── 04_pandas_basics.py
 │   ├── 05_apis_json_async.py
 │   ├── 06_build_api_to_csv.py
-│   └── 07_math_review.py
+│   ├── 07_math_review.py
+│   └── 08_tokens_tiktoken.py
 ├── requirements.txt        # Third-party packages needed by the lessons
 └── README.md               # Setup and run instructions
 ```
@@ -53,12 +54,19 @@ python lessons/04_pandas_basics.py
 python lessons/05_apis_json_async.py
 python lessons/06_build_api_to_csv.py
 python lessons/07_math_review.py
+python lessons/08_tokens_tiktoken.py
 ```
 
 API lesson ko internet chahiye; woh `requests` se aik post aur `httpx` ke saath
 `asyncio.gather` se teen posts mangwata hai. Baqi lessons local examples hain.
 Build lesson public API se posts fetch karta hai, Pandas se clean karta hai,
 aur `data/api_posts_clean.csv` mein save karta hai.
+
+Token lesson `tiktoken` se text encode karta hai, token IDs aur count dikhata
+hai, phir input mein aapka apna text bhi count kar sakta hai. Token count
+encoding/model ke mutabiq badal sakta hai; yeh example `gpt-4o-mini` mapping
+use karta hai. Chat API requests mein message formatting ka extra overhead ho
+sakta hai, is liye raw text ka count total request count se farq ho sakta hai.
 
 ## One-hour review plan
 
